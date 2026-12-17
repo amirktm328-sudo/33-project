@@ -1,0 +1,149 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2d0c8;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #d94f69;
+    font-size: 45px;
+    letter-spacing: 4px;
+}
+
+.subtitle {
+    color: #777;
+    margin: 10px 0 30px;
+}
+
+.sports {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.sport {
+    width: 170px;
+    padding: 25px 10px;
+    background: #f5bdb5;
+    color: white;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 12px #b77e7760;
+}
+
+.sport:hover {
+    transform: translateY(-5px);
+}
+
+.sport.active {
+    background: linear-gradient(135deg, #d77bea, #7814d8);
+    transform: scale(1.05);
+}
+
+.sport span {
+    font-size: 35px;
+}
+
+.sport h3 {
+    margin-top: 10px;
+}
+
+.form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+input {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+button {
+    border: none;
+    border-radius: 8px;
+    background: #d94f69;
+    color: white;
+    padding: 14px 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #b83252;
+}
+
+h2 {
+    color: #d94f69;
+    margin-bottom: 20px;
+}
+
+#participants {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.empty {
+    color: #888;
+}
+
+.player-card {
+    background: #fff0ec;
+    padding: 18px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+}
+
+.player-card h3 {
+    color: #d94f69;
+    margin-bottom: 7px;
+}
+
+.player-card p {
+    color: #666;
+}
+
+.delete-btn {
+    padding: 7px 12px;
+    font-size: 20px;
+}
+
+@media (max-width: 500px) {
+    .container {
+        margin: 25px auto;
+    }
+
+    .sport {
+        width: 135px;
+    }
+
+    .form {
+        flex-direction: column;
+    }
+}
